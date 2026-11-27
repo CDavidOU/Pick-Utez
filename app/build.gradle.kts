@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "mx.edu.utez.memorias"
+    namespace = "mx.edu.utez.pickutez"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "mx.edu.utez.memorias"
+        applicationId = "mx.edu.utez.pickutez"
         minSdk = 33
         targetSdk = 37
         versionCode = 1
@@ -45,6 +45,7 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.ui)
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
@@ -67,10 +68,6 @@ dependencies {
     implementation(libs.okhttp.logging)
 
     implementation(libs.coil.compose)
-    implementation(libs.maplibre.sdk)
-    implementation(libs.play.services.location)
-    implementation(libs.kotlinx.coroutines.play.services)
-    implementation(libs.androidx.work.runtime)
 
     implementation("androidx.compose.material:material-icons-extended")
 }
